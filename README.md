@@ -30,3 +30,7 @@ Plots $I_D$–$V_{GS}$ and $g_m = \partial I_D / \partial V_{GS}$ side-by-side u
 ```powershell
 python e9_transconductance.py
 ```
+## Exercise E10: Threshold Voltage ($V_T$) Extraction
+Extracts the MOSFET threshold voltage from the linear-region transfer curve ($V_{DS} = 0.1\text{ V}$) using linear extrapolation via `np.polyfit` ($x$-intercept $= 1.447\text{ V}$, **$V_T = 1.397\text{ V}$**), and saves `e10_threshold_extraction.png` at 300 dpi:
+```powershell
+python e10_threshold_extraction.py
