@@ -25,3 +25,8 @@ Computes $g_d = \partial I_D / \partial V_{DS}$ using `np.gradient`, saves `e8_m
 ```powershell
 python e8_output_conductance.py
 ```
+## Exercise E9: Transfer Characteristics and Transconductance
+Plots $I_D$–$V_{GS}$ and $g_m = \partial I_D / \partial V_{GS}$ side-by-side using `plt.subplots`, saves `e9_mosfet_transconductance.png` at 300 dpi, and reports peak $g_m$ across $V_{DS}$ biases (**$12.7200\text{ mS}$** at $V_{DS} = 5.0\text{ V}$, $V_{GS} = 5.0\text{ V}$):
+```powershell
+python e9_transconductance.py
+```
