@@ -38,3 +38,7 @@ python e10_threshold_extraction.py
 Loads `Electrical Data/Diode_IV_Temperature.csv`, plots the forward $I$–$V$ characteristics across ambient temperatures ($0\,^\circ\mathrm{C}$ to $75\,^\circ\mathrm{C}$), and saves `e11_diode_iv_temperature.png` at 350 dpi:
 ```powershell
 python e11_diode_characteristics.py
+## Exercise E12: MOSFET $I_D$–$V_{DS}$ Using SPICE Level 1 and Level 3 Equations
+Computes device parameters from process inputs ($t_{ox} = 10\text{ nm}$, $N_A = 10^{16}\text{ cm}^{-3}$, $Q_F = 10^{12}\text{ cm}^{-2}$, $W/L = 4/0.18\,\mu\mathrm{m}$, Al gate $\Phi_M = 4.1\text{ eV}$, $\mu_n = 400\text{ cm}^2/\text{V}\cdot\text{s}$, $V_{T0} \approx 0.151\text{ V}$) and plots $I_D$–$V_{DS}$ for $V_{GS} = 1, 2, 3\text{ V}$, saving `e12a_mosfet_spice_level1.png` and `e12b_mosfet_spice_level3.png` at 350 dpi:
+```powershell
+python e12_mosfet_spice_models.py
