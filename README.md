@@ -7,3 +7,8 @@ matplotlib: 3.11.2
 * 42af262 Format Python version print label
 * 7fd4f03 Add .gitignore to exclude logs, outputs, and editor files
 * 36b49e1 (origin/main) Complete E1: verify Python 3.12 environment and record setup output
+## Exercise E4: Merge Conflict Resolution
+Kept `plt.xlabel("Independent Variable x")` from `main` to clearly define the mathematical role of the horizontal axis relative to $x^2$ and maintain consistency with the primary branch.
+
+## Exercise E5: Round-Trip Commit Hash
+`2676e8c`
