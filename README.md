@@ -16,7 +16,12 @@ Kept `plt.xlabel("Independent Variable x")` from `main` to clearly define the ma
 Loads `Electrical Data/MOSFET_ID_VDS.csv` and prints the column names, shape, and summary statistics:
 ```powershell
 py e6_read_data.py
-## Exercise E6: Read and Inspect MOSFET Data
-Loads `Electrical Data/MOSFET_ID_VDS.csv` and prints column names, shape, and summary statistics:
+## Exercise E7: MOSFET Output Characteristics
+Plots the family of $I_D$–$V_{DS}$ curves across four gate voltages and saves `e7_mosfet_output_characteristics.png` at 300 dpi:
 ```powershell
-py e6_read_data.py
+python e7_output_characteristics.py
+## Exercise E8: Output Conductance and Output Resistance
+Computes $g_d = \partial I_D / \partial V_{DS}$ using `np.gradient`, saves `e8_mosfet_output_conductance.png` at 300 dpi, and extracts $r_o = 1/g_d$ in saturation at $V_{GS} = 5.0\text{ V}$ ($g_d \approx 0.6700\text{ mS}$, **$r_o \approx 1.493\text{ k}\Omega$**):
+```powershell
+python e8_output_conductance.py
+```
