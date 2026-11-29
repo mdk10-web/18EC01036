@@ -5,7 +5,7 @@ import matplotlib
 import matplotlib.pyplot as plt
 
 print("Python version:", sys.version.split()[0])
-print(""numpy version:"", np.__version__)
+print("numpy version:", np.__version__)
 print("pandas:", pd.__version__)
 print("matplotlib:", matplotlib.__version__)
 print("Setup verified!")
