@@ -16,3 +16,7 @@ Kept `plt.xlabel("Independent Variable x")` from `main` to clearly define the ma
 Loads `Electrical Data/MOSFET_ID_VDS.csv` and prints the column names, shape, and summary statistics:
 ```powershell
 py e6_read_data.py
+## Exercise E6: Read and Inspect MOSFET Data
+Loads `Electrical Data/MOSFET_ID_VDS.csv` and prints column names, shape, and summary statistics:
+```powershell
+py e6_read_data.py
