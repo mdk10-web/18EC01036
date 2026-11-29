@@ -12,3 +12,7 @@ Kept `plt.xlabel("Independent Variable x")` from `main` to clearly define the ma
 
 ## Exercise E5: Round-Trip Commit Hash
 `2676e8c`
+## Exercise E6: Read and Inspect MOSFET Data
+Loads `Electrical Data/MOSFET_ID_VDS.csv` and prints the column names, shape, and summary statistics:
+```powershell
+py e6_read_data.py
