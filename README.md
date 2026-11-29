@@ -34,3 +34,7 @@ python e9_transconductance.py
 Extracts the MOSFET threshold voltage from the linear-region transfer curve ($V_{DS} = 0.1\text{ V}$) using linear extrapolation via `np.polyfit` ($x$-intercept $= 1.447\text{ V}$, **$V_T = 1.397\text{ V}$**), and saves `e10_threshold_extraction.png` at 300 dpi:
 ```powershell
 python e10_threshold_extraction.py
+## Exercise E11: Diode $I$–$V$ Characteristics Across Ambient Temperatures
+Loads `Electrical Data/Diode_IV_Temperature.csv`, plots the forward $I$–$V$ characteristics across ambient temperatures ($0\,^\circ\mathrm{C}$ to $75\,^\circ\mathrm{C}$), and saves `e11_diode_iv_temperature.png` at 350 dpi:
+```powershell
+python e11_diode_characteristics.py
